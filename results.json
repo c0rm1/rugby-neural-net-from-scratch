@@ -1,0 +1,173 @@
+{
+  "data": {
+    "matches": 13539,
+    "train": 8799,
+    "validation": 602,
+    "test": 1419,
+    "train_period": "2008-09-05 to 2023-06-17",
+    "test_period": "2024-07-05 to 2026-11-29"
+  },
+  "hidden_units_by_val_logloss": {
+    "2": 0.5398,
+    "4": 0.5383,
+    "8": 0.5372,
+    "16": 0.5365
+  },
+  "hidden_units": 16,
+  "test": {
+    "MLP": {
+      "log_loss": 0.5449,
+      "brier": 0.1825,
+      "accuracy": 0.7357,
+      "n": 1419
+    },
+    "Logistic regression": {
+      "log_loss": 0.5473,
+      "brier": 0.1834,
+      "accuracy": 0.7385,
+      "n": 1419
+    },
+    "Elo expectation": {
+      "log_loss": 0.6,
+      "brier": 0.2053,
+      "accuracy": 0.6744,
+      "n": 1419
+    },
+    "Home always (rate)": {
+      "log_loss": 0.6204,
+      "brier": 0.2144,
+      "accuracy": 0.6906,
+      "n": 1419
+    }
+  },
+  "home_win_rate_train": 0.6628,
+  "test_european": {
+    "MLP": {
+      "log_loss": 0.5165,
+      "brier": 0.1695,
+      "accuracy": 0.7714,
+      "n": 245
+    },
+    "Elo expectation": {
+      "log_loss": 0.5617,
+      "brier": 0.1878,
+      "accuracy": 0.702,
+      "n": 245
+    }
+  },
+  "round2": [
+    {
+      "date": "2026-12-11",
+      "home": "Stade Francais",
+      "away": "Northampton Saints",
+      "p_home_win": 0.492,
+      "elo_home": 1713,
+      "elo_away": 1883
+    },
+    {
+      "date": "2026-12-11",
+      "home": "Glasgow Warriors",
+      "away": "Pau",
+      "p_home_win": 0.742,
+      "elo_home": 1900,
+      "elo_away": 1817
+    },
+    {
+      "date": "2026-12-12",
+      "home": "10bet Lions",
+      "away": "Toulouse",
+      "p_home_win": 0.165,
+      "elo_home": 1507,
+      "elo_away": 1874
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Leicester Tigers",
+      "away": "Clermont",
+      "p_home_win": 0.826,
+      "elo_home": 1849,
+      "elo_away": 1686
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Montpellier",
+      "away": "Vodacom Bulls",
+      "p_home_win": 0.722,
+      "elo_home": 1873,
+      "elo_away": 1837
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Saracens",
+      "away": "La Rochelle",
+      "p_home_win": 0.655,
+      "elo_home": 1755,
+      "elo_away": 1759
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Leinster Rugby",
+      "away": "Sale Sharks",
+      "p_home_win": 0.938,
+      "elo_home": 1971,
+      "elo_away": 1570
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Bristol Bears",
+      "away": "Munster Rugby",
+      "p_home_win": 0.732,
+      "elo_home": 1735,
+      "elo_away": 1692
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Cardiff Rugby",
+      "away": "Bath Rugby",
+      "p_home_win": 0.556,
+      "elo_home": 1644,
+      "elo_away": 1791
+    },
+    {
+      "date": "2026-12-13",
+      "home": "Exeter Chiefs",
+      "away": "Connacht Rugby",
+      "p_home_win": 0.691,
+      "elo_home": 1695,
+      "elo_away": 1719
+    },
+    {
+      "date": "2026-12-13",
+      "home": "Bordeaux-Begles",
+      "away": "DHL Stormers",
+      "p_home_win": 0.706,
+      "elo_home": 1870,
+      "elo_away": 1853
+    },
+    {
+      "date": "2026-12-13",
+      "home": "Racing 92",
+      "away": "Gloucester Rugby",
+      "p_home_win": 0.65,
+      "elo_home": 1684,
+      "elo_away": 1716
+    }
+  ],
+  "landscape": {
+    "path_variance_in_plane": [
+      0.944,
+      0.038
+    ],
+    "start_loss": 0.5597,
+    "end_loss": 0.5416
+  },
+  "xor": {
+    "perceptron_converged": false,
+    "mlp_predictions": [
+      0.003,
+      0.999,
+      0.999,
+      0.003
+    ]
+  }
+}
